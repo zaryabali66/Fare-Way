@@ -16,4 +16,4 @@ Fare Way is a travel and local discovery website for Islamabad.
 ## Author
 Zaryab Ali
 M.Mustafa
-Tayab Shahzad
+Tayyab Shahzad
